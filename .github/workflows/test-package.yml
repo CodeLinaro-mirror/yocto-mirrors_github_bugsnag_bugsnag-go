@@ -57,5 +57,6 @@ jobs:
       working-directory: go/src/github.com/bugsnag/bugsnag-go
       if: matrix.os == 'ubuntu'
       env:
+        DEBUG: 1
         GO_VERSION: ${{ matrix.go-version }}
       run: bundle exec maze-runner --color --format progress
